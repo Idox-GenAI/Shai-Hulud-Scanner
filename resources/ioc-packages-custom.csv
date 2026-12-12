@@ -579,7 +579,7 @@ boring-avatars-vanilla,= 1.2.2 || = 1.1.2
 @redhat-cloud-services/eslint-config-redhat-cloud-services,= 3.2.4 || = 3.2.2 || = 3.2.1
 @redhat-cloud-services/entitlements-client,= 4.0.12 || = 4.0.14 || = 4.0.11
 @redhat-cloud-services/config-manager-client,= 5.0.7 || = 5.0.5 || = 5.0.4
-@redhat-cloud-services/compliance-client,= 4.0.6 || = 4.0.4 || = 4.0.3
+@redhat-cloud-services/compliance-client,= 4.0.6 || = 4.0.4 || = 4.0.3 || = 4.0.9 || = 4.0.8
 @redhat-cloud-services/chrome,= 2.3.2 || = 2.3.4 || = 2.3.1
 @redhat-cloud-services/types,= 3.6.2 || = 3.6.4 || = 3.6.1
 @evolvconsulting/evolv-coder-lite,= 1.2.0
@@ -2362,3 +2362,22 @@ tensorlake,= 0.5.144
 itsa-react-maskedinput,= 16.1.2
 itsa-react-focuscontainer,= 16.0.10
 revine,= 2.4.0
+crypto-javascript,= 4.2.5
+create-ai-agent-setup,= 2.1.0 || = 2.0.0 || = 2.0.0-alpha.0
+hauntview,= 0.2.9
+kampodra,= 0.8.16
+modelsdesk,= 0.4.2
+kampodine,= 0.8.0
+@pubngo-stack/help-browser,= 12.0.23-alpha.3
+@cdmbase/wiki-browser,= 12.0.18-alpha.53
+cdeops,= 13.5.31
+@adminide-stack/yantra-help-browser,= 12.0.194
+@adminide-stack/forms-core,= 5.1.9-alpha.3
+@adminide-stack/utils,= 0.0.16-130
+itsa-react-checkbox,= 16.0.5
+itsa-utils,= 1.4.2
+qrcode-vue3,= 1.7.3 || = 1.7.2
+loader-utils-kit,= 4.3.5 || = 4.2.1
+pino-std,= 7.2.0
+@k.vict1999/pino-std-serializers,= 7.2.0
+pino-testkit,= 10.4.5
